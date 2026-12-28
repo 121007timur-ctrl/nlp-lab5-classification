@@ -1,0 +1,3 @@
+method,correct,total,accuracy_pct
+A: MultinomialNB,1333,1494,89.22
+B: LogisticRegression,1341,1494,89.76
