@@ -16,4 +16,7 @@
 1. Установите зависимости:
    ```bash
    pip install scikit-learn pandas matplotlib
-   
+
+2. Запустите эксперимент:
+   ```bash
+   python scripts/run_experiment.py
